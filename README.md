@@ -37,7 +37,7 @@ working remotely from Pakistan to the world.
 
 - **Quality over quantity** — 4 deep projects, not 40 shallow ones
 - **Evidence over claims** — if it is not tested live, I do not say it works
-- **Agents with tools** — terminal, 【entity-GitHub¦canonical_name=GitHub】, web search, file systems
+- **Agents with tools** — terminal, GitHub, Vercel, Manus AI, web search, file systems
 - **Multi-provider by design** — no single API is a single point of failure
 
 ## 🛠️ Stack
